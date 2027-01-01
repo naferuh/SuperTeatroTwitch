@@ -1,1 +1,30 @@
-{"downloadUrl":"https://github.com/naferuh/SuperTeatroTwitch/releases/latest/download/SuperTeatroTwitch.zip","notes":"Better Player","version":"1.7.6"}
+{
+  "downloadUrl": "https://github.com/naferuh/SuperTeatroTwitch/releases/latest/download/SuperTeatroTwitch.zip",
+  "notes": "v1.7.7: otimizacao do trabalho invisivel da Twitch e das verificacoes repetidas, sem limitar qualidade.",
+  "version": "1.7.7",
+  "files": [
+    "background.js",
+    "cast-encoder.js",
+    "content.js",
+    "icon128.png",
+    "icon16.png",
+    "icon48.png",
+    "manifest.json",
+    "offscreen.html",
+    "offscreen.js",
+    "popup.html",
+    "popup.js",
+    "super-teatro.css",
+    "update.js",
+    "troca-preta.js"
+  ],
+  "removedFiles": [
+    "cast-bridge.js"
+  ],
+  "updaterUrl": "https://github.com/naferuh/SuperTeatroTwitch/releases/latest/download/SuperTeatroPlayerUpdater.exe",
+  "changelog": [
+    "Otimização: redução do trabalho invisível da Twitch no modo Better Player.",
+    "Otimização: menos verificações repetidas de chat, canais, mouse e transmissão.",
+    "Preservação: qualidade da live, aparência e funcionalidades mantidas."
+  ]
+}
